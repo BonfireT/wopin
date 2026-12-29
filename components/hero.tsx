@@ -18,13 +18,13 @@ const Hero = () => {
           data-aos="zoom-in"
           className="font-serif text-3xl font-extrabold uppercase leading-tight tracking-wide text-[#8B4513] [text-shadow:_2px_2px_8px_rgb(255_255_255_/_60%)] sm:text-4xl md:text-5xl lg:text-6xl"
         >
-          2026: Our Year of Divine Mandate!
+          2027: Our Year of Open Doors!
           <span
             data-aos="fade-down"
             data-aos-delay="300"
             className="mt-2 block text-2xl italic tracking-normal sm:text-3xl md:text-4xl lg:text-5xl"
           >
-            Luke 4:18-19
+            Revelation 3:7
           </span>
         </h1>
       </div>

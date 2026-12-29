@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const Mission = () => {
   return (
     <section className="flex flex-col items-center bg-zinc-50 px-12 py-12 text-center dark:bg-black">
@@ -20,8 +22,8 @@ const Mission = () => {
 
       {/* Ticket CTA */}
       <div className="mt-8 flex flex-col items-center gap-4">
-        
-          <a href="https://www.eventbrite.com/e/women-of-purpose-international-network-liquid-fire-conference-2027-tickets-1556733685359"
+        <a
+          href="https://www.eventbrite.com/e/women-of-purpose-international-network-liquid-fire-conference-2027-tickets-1556733685359"
           target="_blank"
           rel="noopener noreferrer"
           className="rounded border border-gray-400 px-4 py-1 text-sm text-gray-700 transition-colors hover:bg-gray-100"
@@ -67,12 +69,12 @@ const Mission = () => {
           We will be glad to answer your written questions or speak with you
           at one of our meetings. Please feel free to contact us for more
           information via our{" "}
-          
-            <a href="https://www.wopin.org/contact-us.html"
+          <Link
+            href="/contact-us"
             className="font-semibold underline hover:text-[#8B0000]"
           >
             contact us page
-          </a>
+          </Link>
           .
         </p>
 
